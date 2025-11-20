@@ -1,0 +1,9 @@
+footer{
+  background-color: #ffe8b4;
+}
+
+#footer_items{
+  display: flex;
+  justify-content: center;
+  padding-bottom: 40px;
+}
